@@ -1,3 +1,3 @@
 # 3D-game-demo
 This is my first gift repository
-Author - Ashish Singh
+Author - Ashish kumar Singh
